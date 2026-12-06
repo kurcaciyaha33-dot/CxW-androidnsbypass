@@ -4,6 +4,7 @@ plugins {
 
 android {
     namespace = "dev.alexytomi.androidnsbypass"
+    ndkVersion = "27.3.13750724"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -28,7 +29,7 @@ android {
     externalNativeBuild {
         cmake {
             path("src/main/cpp/CMakeLists.txt")
-            version = "3.22.1"
+            version = "3.30.5"
         }
     }
 
